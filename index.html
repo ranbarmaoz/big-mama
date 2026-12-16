@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<!-- היידה התחלנו, בעזרת השם נעשה ונצליח -->
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ביג מאמא - ספר על לידה מאת ד״ר גילי חכימה קוניאק</title>
+<meta name="description" content="ביג מאמא - תמיכה וחיבור לכוחות החיים בלידה. ספר הכנה ללידה מאת ד״ר גילי חכימה קוניאק, דולה ומדענית: חופש בחירה, תמיכה רגשית וכלים לדולות.">
+<!-- דמו פרטי: לא לאינדוקס עד ההשקה. בהשקה: index,follow + canonical + og:image -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="book">
+<meta property="og:title" content="ביג מאמא - תמיכה וחיבור לכוחות החיים בלידה">
+<meta property="og:description" content="הלידה היא שלך. ואת לא לבד. ספר מאת ד״ר גילי חכימה קוניאק.">
+<meta property="og:locale" content="he_IL">
+<meta name="theme-color" content="#1E1713">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Frank+Ruhl+Libre:wght@500;700&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Book","name":"ביג מאמא","alternativeHeadline":"תמיכה וחיבור לכוחות החיים בלידה","inLanguage":"he","bookFormat":"https://schema.org/Paperback","author":{"@id":"#gili"}},
+{"@type":"Person","@id":"#gili","name":"ד״ר גילי חכימה קוניאק","jobTitle":"דולה ומטפלת רגשית","alumniOf":"האוניברסיטה העברית","knowsAbout":["לידה","ליווי לידה","אקולוגיה ואבולוציה"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"אני כבר בקורס הכנה ללידה. אני צריכה גם את הספר?","acceptedAnswer":{"@type":"Answer","text":"הספר לא בא במקום קורס או ספרי הכנה. הוא עוסק בבחירות שלך, בצרכים הרגשיים ובמי שיהיה לצידך."}},
+{"@type":"Question","name":"אני מתכננת ללדת עם אפידורל. זה ספר בשבילי?","acceptedAnswer":{"@type":"Answer","text":"כן. הספר מדבר על חופש לבחור, וזה כולל אפידורל. יש בו חלק על לידה טובה עם אפידורל."}},
+{"@type":"Question","name":"זה ספר רפואי?","acceptedAnswer":{"@type":"Answer","text":"לא. זה ספר על תמיכה, רגש ובחירה, שנשען גם על ידע מדעי. הוא לא מחליף ייעוץ רפואי."}}]}]}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="navrow">
+    <a class="logo" href="#top">ביג <span>מאמא</span></a>
+    <nav class="links" aria-label="ניווט ראשי">
+      <a href="#story">הסיפור</a><a href="#peek">פרק לדוגמה</a><a href="#faq">שאלות</a><a href="#doulas">למלוות</a><a href="#contact">צור קשר</a>
+    </nav>
+    <a class="btn btn-buy" href="#buy">שמרי לי עותק</a>
+  </div>
+  <nav class="chips" id="chips" aria-label="קפיצה לחלקים">
+    <a href="#story">הסיפור</a><a href="#peek">פרק לדוגמה</a><a href="#faq">שאלות</a><a href="#doulas">למלוות</a><a href="#buy">עותק</a><a href="#contact">צור קשר</a><a href="#freedom">חופש</a><a href="#maze">המבוך</a><a href="#gili">המחברת</a>
+  </nav>
+  <div class="prog" id="prog"></div>
+</header>
+
+<main id="site">
+
+<section class="hero band dark" id="top">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="blob fall" style="width:420px;height:420px;background:#B3201F;opacity:.3;left:-80px;top:10%"></div>
+  <div class="blob fall" style="width:300px;height:300px;background:#D99A3D;opacity:.3;left:12%;top:45%"></div>
+  <div class="wrap">
+    <div class="plate">
+      <h1>ביג מאמא - תמיכה וחיבור לכוחות החיים בלידה<span>ספר מאת ד״ר גילי חכימה קוניאק</span></h1>
+      <p class="big" id="big" aria-label="הלידה היא שלך. ואת לא לבד."><span class="l1">הלידה היא שלך.</span><span class="l2">ואת לא לבד.</span></p>
+      <p class="lede" data-for="mom">יש ספרים שמכינים את הגוף ללידה. הספר הזה מכין את מה שמסביב: את הבחירות שלך, את האנשים שלצידך, ואת התנאים שיאפשרו לך ללדת את הלידה שלך.</p>
+      <p class="lede" data-for="doula" hidden>רוב הספרים עונים על השאלה מה לעשות בחדר הלידה. הספר הזה עוסק בשאלה שקשה יותר ללמד: מי להיות ליד האישה שיולדת.</p>
+      <div class="cta-row">
+        <a class="btn btn-buy" href="#buy">שמרי לי עותק <span class="arr" aria-hidden="true">←</span></a>
+        <a class="btn btn-line" href="#peek">לקריאת פרק לדוגמה</a>
+      </div>
+      <div class="path" role="group" aria-labelledby="pathq">
+        <p id="pathq">מה מביא אותך לכאן?</p>
+        <div class="seg">
+          <button type="button" id="p-mom" data-path="mom" aria-pressed="true">אני לקראת לידה</button>
+          <button type="button" id="p-doula" data-path="doula" aria-pressed="false">אני מלווה יולדות</button>
+        </div>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="book3" id="book">
+        <div class="spine"></div><div class="pages"></div>
+        <img src="assets/img/cover.jpg" width="560" height="794" alt="כריכת הספר ביג מאמא: אישה מבוגרת מחבקת מאחור אישה הרה, בצילום בגווני ספיה עם צעיף אדום">
+      </div>
+      <div class="shadow"></div>
+    </div>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="story band" id="story">
+  <div class="wrap">
+    <p class="eyebrow rv">מאיפה הספר הזה מגיע</p>
+    <h2 class="rv">הכנה ללידה: שתי לידות, אישה אחת</h2>
+    <p class="narrow rv">הסיפור של גילי, כפי שהיא מספרת אותו בפרק הראשון של הספר. אותה אישה, אותה הכנה. ההבדל היה במי שעמדה לצידה.</p>
+    <div class="duo">
+      <article class="birth glass rv">
+        <h3>הלידה הראשונה</h3>
+        <p class="sub">בלי ליווי רציף</p>
+        <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/></svg><div><span class="k">איך התכוננה</span><p>קראה את הספר הנכון, עשתה את קורס ההכנה הכי טוב שמצאה, הייתה בכושר ותרגלה יוגה.</p></div></div>
+        <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/></svg><div><span class="k">מי הייתה לצידה</span><p>לא הייתה אישה אחת יציבה שתלווה אותה לאורך כל הלידה.</p></div></div>
+        <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/></svg><div><span class="k">איך הרגישה</span><p>שהלידה התגלגלה לכיוון שלא רצתה.</p></div></div>
+        <p class="bq">״חשבתי שאני מוכנה ללידה. אך כמה <span class="nb">טעיתי...״</span></p>
+      </article>
+      <article class="birth b2 glass rv" style="--d:150ms">
+        <h3>הלידה השנייה</h3>
+        <p class="sub">עם ליווי רציף</p>
+        <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/></svg><div><span class="k">איך התכוננה</span><p>הפעם ההכנה כללה גם את מי שתהיה איתה בחדר.</p></div></div>
+        <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5 11-11"/></svg><div><span class="k">מי הייתה לצידה</span><p>מלווה שהכירה אותה לאורך ההיריון ונשארה איתה עד הסוף.</p></div></div>
+        <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/></svg><div><span class="k">איך הרגישה</span><p>שיש מי ששומרת עליה, ושהיא יכולה להתמסר ללידה.</p></div></div>
+        <p class="bq">״איך זה יכול להיות שלשני האירועים השונים בתכלית שעברנו, קוראים <span class="nb">׳לידה׳?״</span></p>
+      </article>
+    </div>
+    <div class="gap rv">
+      <p><b>הספר נולד מהפער הזה.</b>לא כדי להבטיח לידה מסוימת, אלא כדי שתדעי מה עוד אפשר להכין: את הבחירה, את התמיכה, ואת מי שיהיה לצידך.</p>
+      <a class="btn btn-buy" href="#buy">שמרי לי עותק <span class="arr" aria-hidden="true">←</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="freedom band" id="freedom">
+  <div class="blob" data-par=".3" style="width:520px;height:520px;background:#E9B872;opacity:.4;left:-160px;top:-120px"></div>
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">זהו ספר של חופש</p>
+      <h2 class="rv">איך את רואה את הלידה שלך?</h2>
+      <p class="narrow rv">לפני מה שאפשרי בבית החולים, לפני פרוטוקולים ולפני מה שסיפרו לך. בחרי מה שמתאים לך. אין כאן תשובה נכונה.</p>
+      <div class="opts" id="opts" role="group" aria-label="איך את מדמיינת את הלידה"></div>
+    </div>
+    <div class="vision glass rv" aria-live="polite">
+      <h3>הלידה שאת מדמיינת</h3>
+      <p class="mine empty" id="mine">עוד לא בחרת. זה לוקח רגע.</p>
+      <blockquote>
+        <p>״אם את לא בוחרת איך את רוצה ללדת, מישהו אחר יבחר בשבילך. [...] ואם מתוך מודעות את אומרת: אני לא רוצה לבחור, [...] גם זו זכותך וגם זה חופש.״</p>
+        <span class="src">מתוך הפרק ״חופש. מניפסט״</span>
+      </blockquote>
+      <div class="cta-row" style="margin-top:20px"><a class="btn btn-buy" href="#buy">שמרי לי עותק <span class="arr" aria-hidden="true">←</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="maze band" id="maze">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">רעיון מתוך הספר</p>
+      <h2 class="rv">הלידה כמבוך - ולמה תמיכה משנה</h2>
+      <p class="rv">יש כמה כניסות וכמה יציאות, ובדרך צמתים שכל אחד מהם יכול לשנות את ההמשך. האישה שיולדת רואה לרוב רק צעד או שניים קדימה. מי שמכירה את הדרך יכולה לצפות חלק מהפניות, ולעזור לה להגיע קרוב ככל האפשר ליציאה שבחרה.</p>
+      <p class="rv">בספר גילי פורשת את המבוך הזה: מה קורה בצמתים, איפה יש בחירה גם בתוך בית החולים, ומה עושה מי שמלווה כדי שהיולדת לא תלך בו לבד.</p>
+    </div>
+    <div class="mz rv" style="--d:120ms">
+      <svg viewBox="0 0 400 300" role="img" aria-labelledby="mzt">
+        <title id="mzt">איור של מבוך: נקודה בצבע ענבר מסמנת את היולדת. השביל מתגלה כשגוללים, ועם ליווי רואים יותר מהמבוך</title>
+        <defs>
+          <radialGradient id="fg"><stop offset="0" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+          <radialGradient id="hg"><stop offset="0" stop-color="#E9B872" stop-opacity=".45"/><stop offset="1" stop-color="#E9B872" stop-opacity="0"/></radialGradient>
+          <mask id="fogm"><rect width="400" height="300" fill="#000"/><circle id="lens" cx="120" cy="190" r="62" fill="url(#fg)"/></mask>
+        </defs>
+        <g stroke="#D9C7B8" stroke-width="3" fill="none" opacity=".14"><path id="walls" d="M20 40H380M20 40V260M380 40V260M20 260H380M80 40V120M80 160V260M140 100V200M140 100H240M200 40V60M240 100V160M240 200V260M300 40V140M300 180V220H360M80 160H200M200 160V220H140"/></g>
+        <g mask="url(#fogm)"><use href="#walls" stroke="#FAF3EA" stroke-width="3" fill="none"/></g>
+        <circle id="halo" cx="120" cy="190" r="70" fill="url(#hg)" opacity="0"/>
+        <path id="route" d="M110 190V140H170V130H270V70H340V250" stroke="#D9C7B8" stroke-width="3" stroke-linecap="round" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <circle class="node" cx="170" cy="140" r="4" fill="#E0574F"/><circle class="node" cx="270" cy="130" r="4" fill="#E0574F" style="animation-delay:.8s"/><circle class="node" cx="340" cy="70" r="4" fill="#E0574F" style="animation-delay:1.6s"/>
+        <circle cx="120" cy="190" r="8" fill="#E9B872"/>
+        <text x="340" y="285" fill="#D9C7B8" font-size="14" font-family="Assistant" text-anchor="middle">היציאה שבחרת</text>
+      </svg>
+      <div class="seg" role="group" aria-label="איך רואים את המבוך">
+        <button type="button" id="m-alone" aria-pressed="true">לבד במבוך</button>
+        <button type="button" id="m-bm" aria-pressed="false">עם ביג מאמא</button>
+      </div>
+      <p class="mzcap" id="mzcap" aria-live="polite">כשאת לבד את רואה רק את מה שקרוב אלייך. הפנייה הבאה עלולה להפתיע.</p>
+    </div>
+  </div>
+</section>
+
+<section class="who band" id="bigmama">
+  <span class="qm" data-par=".15" aria-hidden="true">״</span>
+  <div class="wrap">
+    <p class="eyebrow rv">אז מי זו ביג מאמא?</p>
+    <blockquote class="rv"><p>״גם אם את נופלת, הביג מאמא תופסת אותך.״</p><span class="src">מתוך הפרק ״גישת התמיכה של הביג מאמא״</span></blockquote>
+    <div class="two">
+      <div class="card glass tilt rv"><p class="k">השאלה הראשונה</p><h3>מה לעשות?</h3><p>איזה תרגיל מתאים עכשיו, איזה עיסוי יקל, מה יקדם את הלידה. על זה נכתבו כבר הרבה ספרים.</p></div>
+      <div class="card glass tilt on rv" style="--d:100ms"><p class="k">השאלה שהספר הזה עוסק בה</p><h3>מי להיות?</h3><p>איזו תחושה המלווה נותנת ליולדת, איזו נוכחות היא מביאה לחדר, ואיך היא נשארת איתה גם ברגעים הקשים, בלי להיבהל ובלי לברוח.</p></div>
+    </div>
+    <p class="narrow rv" style="margin-top:30px">ביג מאמא היא לא אדם מסוים. בספר זו דמות של נוכחות: יציבה, עוטפת, יודעת את הדרך, ומשאירה את ההובלה בידי היולדת. היא יכולה להיות דולה, מיילדת, בן או בת זוג, ובסוף גם היולדת עצמה.</p>
+  </div>
+</section>
+
+<section class="inside band" id="inside">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <p class="eyebrow rv">מה יש בספר</p>
+        <h2 class="rv">מדע, גוף, רגש, וסיפורים מחדר הלידה</h2>
+      </div>
+    </div>
+    <p class="narrow rv">הספר אינו מחליף את ספרי ההכנה ללידה, הוא משלים אותם. לצד הידע יש בו סיפורים אמיתיים של נשים מהקליניקה ומחדר הלידה, בשמות בדויים.</p>
+    <div class="rail" id="rail" tabindex="0" aria-label="פרקי הספר"></div>
+    <div class="arrows"><button type="button" id="prev" aria-label="הפרק הקודם">→</button><button type="button" id="next" aria-label="הפרק הבא">←</button></div>
+    <p class="hint">שמות הפרקים לקוחים מכתב היד ועשויים להשתנות בעריכה.</p>
+  </div>
+</section>
+
+<section class="peek band" id="peek">
+  <div class="wrap head">
+    <p class="eyebrow rv">פרק מהספר</p>
+    <h2 class="rv">תקראי לפני שתחליטי</h2>
+    <div class="tabs rv" role="tablist" aria-label="קטעים מהספר">
+      <button type="button" role="tab" id="t1" aria-selected="true" aria-controls="x1">רגע מחדר הלידה</button>
+      <button type="button" role="tab" id="t2" aria-selected="false" aria-controls="x2">הלידה מסתיימת רק בלידה</button>
+    </div>
+  </div>
+  <article class="page rv" role="tabpanel" id="x1" aria-labelledby="t1">
+    <p class="chap">מתוך הפרק ״חופש. מניפסט״</p>
+    <div class="txt">
+      <p>נטע היתה באמצע הלידה. היתה בתוך חדר הלידה כבר שלוש שעות, עם אפידורל, מתנועעת והלידה מתקדמת. אמא שלה הגיעה לביקור וסימנה לי הדולה לבוא איתה החוצה להחליף כמה מילים.</p>
+      <p>בחוץ היא אמרה לי: ״יש לי הרגשה לא טובה״. עניתי לה שכל הסימנים כרגע טובים. היא ענתה לי: ״בבקשה תשכנעי את הבת שלי ללכת לניתוח קיסרי״.</p>
+      <div class="more" id="more1" hidden>
+        <p>עניתי לה ״זו הבחירה של הבת שלך. היא ביקשה ממני בזמן הלידה לעזור לה ולתמוך בה בלידה וגינלית טבעית כמה שיותר, ולכן כך אני עושה.״</p>
+        <p>כעבור שלוש שעות נטע ילדה בלידה וגינלית רגילה.</p>
+        <p>לפעמים האנשים מסביב רוצים בטובת היולדת אך מונעים מתוך הפחד של עצמם, ועלולים לבלבל את היולדת ולהרחיקה מהרצון העמוק שלה.</p>
+      </div>
+    </div>
+    <div class="cta-row" style="margin-top:8px">
+      <button type="button" class="btn btn-line" id="rm1" aria-expanded="false" aria-controls="more1">להמשך הקטע</button>
+      <a class="btn btn-buy" id="rmbuy" href="#buy" hidden>שמרי לי עותק <span class="arr" aria-hidden="true">←</span></a>
+    </div>
+  </article>
+  <article class="page" role="tabpanel" id="x2" aria-labelledby="t2" hidden>
+    <p class="chap">מתוך הפרק ״מה כל כך מיוחד בזמן לידה?״</p>
+    <div class="txt">
+      <p>לידה מתרחשת במרחב שבו הזמן אינו משחק תפקיד וגם אין לו משמעות. רק הרגע הנוכחי חשוב. יכולה להיות לידה טובה גם כשהיא קצרה וגם כשהיא ארוכה.</p>
+      <p>כמו בטיסה, כשכולם כבר ישובים במטוס, הטיסה החלה. אם יש עיכוב ועוד לא ממריאים, אם הטייס צריך לעשות עיקוף כי יש ענני סערה, כל אלו לא משנים לנוסעים.</p>
+      <p>הטיסה עדיין לא הסתיימה. היא מסתיימת רק כשנוחתים. הלידה מסתיימת רק בלידה.</p>
+    </div>
+    <div class="cta-row" style="margin-top:8px"><a class="btn btn-buy" href="#buy">שמרי לי עותק <span class="arr" aria-hidden="true">←</span></a></div>
+  </article>
+  <p class="fine">השמות בספר בדויים.</p>
+</section>
+
+<section class="gili band" id="gili">
+  <div class="wrap">
+    <figure class="portrait rv"><img src="assets/img/gili.jpg" width="640" height="706" alt="ד״ר גילי חכימה קוניאק מחייכת, בחצר עם צמחייה" loading="lazy"></figure>
+    <div>
+      <p class="eyebrow rv">על ד״ר גילי חכימה קוניאק</p>
+      <h2 class="rv">מדענית שהפכה לדולה</h2>
+      <div class="pull rv"><p class="serif">״בגיל שמונה הכרזתי שאני אהיה חוקרת טבע. וכך היה.״</p></div>
+      <p class="rv">ד״ר גילי חכימה קוניאק היא דוקטור לאקולוגיה ואבולוציה של צמחים. היא עבדה כמרצה וחוקרת באוניברסיטה העברית, למדה בהרווארד והרצתה בכנסים ברחבי העולם. אחרי שתי הלידות הראשונות שלה החליפה מסלול.</p>
+      <div class="facts">
+        <div class="glass rv"><b data-count="2018">2018</b><span>מלווה לידות כדולה</span></div>
+        <div class="glass rv" style="--d:100ms"><b data-count="2020">2020</b><span>מטפלת רגשית</span></div>
+      </div>
+      <p class="rv">החיבור הזה הוא לב הספר: חשיבה של חוקרת שבודקת איך הגוף התפתח, יחד עם שנים של נוכחות בחדר הלידה, ליד נשים אמיתיות.</p>
+      <span class="igwrap rv"><a class="igx tilt" href="https://www.instagram.com/dr._gili_hakima_koniak/"><span class="ring" aria-hidden="true"><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" class="dot"/></svg></span><span class="txt"><b>בואי להכיר את גילי באינסטגרם</b><small>@dr._gili_hakima_koniak</small></span><span class="go" aria-hidden="true">←</span></a></span>
+    </div>
+  </div>
+</section>
+
+<section class="doulas band" id="doulas">
+  <div class="wrap">
+    <p class="eyebrow rv">לדולות, למיילדות ולמלוות לידה</p>
+    <h2 class="rv">ספר לדולות ולאנשי מקצוע</h2>
+    <p class="narrow rv">אם את כבר יודעת מה לעשות בחדר הלידה, הספר הזה יעזור לך לחשוב על מה שקשה יותר לנסח: איך להחזיק את המרחב, איך להקשיב למה שלא נאמר, ואיך לשמור על הבחירה של היולדת גם כשהסביבה לוחצת לכיוון אחר.</p>
+    <div class="listen">
+      <div class="glass tilt rv"><h3>הקשבה רחבה</h3><p>להקשיב למה שהאישה אומרת, למה שהגוף שלה מספר, ולסימנים שמתחת לפני השטח.</p></div>
+      <div class="glass tilt rv" style="--d:100ms"><h3>להיות ביחד בקושי</h3><p>הקושי לא נעלם כשמישהי לצידך. אבל הביחד משנה את האופן שבו הוא נחווה.</p></div>
+      <div class="glass tilt rv" style="--d:200ms"><h3>המבוך והצמתים</h3><p>איך להוביל ולתמוך לאורך הלידה, כולל בלידה עם אפידורל, כך שהיולדת תגיע קרוב ככל האפשר למה שביקשה.</p></div>
+    </div>
+    <div class="cta-row rv"><a class="btn btn-buy" href="#buy">שמרי לי עותק <span class="arr" aria-hidden="true">←</span></a><a class="btn btn-line" href="#buy" data-info="group">הזמנה קבוצתית לצוות או לקורס</a></div>
+  </div>
+</section>
+
+<section class="faq band" id="faq">
+  <div class="wrap">
+    <p class="eyebrow rv">לפני שמחליטים</p>
+    <h2 class="rv">שאלות נפוצות על הספר</h2>
+    <details class="rv"><summary>אני כבר בקורס הכנה ללידה. אני צריכה גם את הספר?</summary><p>הספר לא בא במקום קורס או במקום ספרי ההכנה המוכרים. הוא עוסק במה שפחות מקבל מקום שם: הבחירות שלך, הצרכים הרגשיים, ומי שיהיה לצידך.</p></details>
+    <details class="rv"><summary>מתי כדאי לקרוא?</summary><p>בכל שלב בהיריון. כדאי להתחיל כשיש עוד זמן לחשוב, לבחור ולהכין את מי שיהיה לצידך.</p></details>
+    <details class="rv"><summary>אני מתכננת ללדת עם אפידורל. זה ספר בשבילי?</summary><p>כן. הספר מדבר על חופש לבחור, וזה כולל אפידורל. יש בו גם חלק שלם על לידה טובה עם אפידורל.</p></details>
+    <details class="rv"><summary>זה רלוונטי גם לבן או לבת הזוג?</summary><p>כן. בספר, ביג מאמא יכולה להיות גם מי שנמצא לצידך בחדר.</p></details>
+    <details class="rv"><summary>זה ספר רפואי?</summary><p>לא. זה ספר על תמיכה, רגש ובחירה, שנשען גם על ידע מדעי. הוא לא מחליף ייעוץ רפואי ולא מבטיח מהלך לידה מסוים.</p></details>
+    <details class="rv"><summary>כבר ילדתי, והלידה לא הייתה כמו שרציתי.</summary><p>הספר נכתב מתוך חוויה כזאת בדיוק. הוא עוסק גם בחוויות לידה קודמות ובהשפעה שלהן על ההכנה ללידה הבאה.</p></details>
+    <div class="cta-row rv"><a class="btn btn-buy" href="#buy">שמרי לי עותק <span class="arr" aria-hidden="true">←</span></a></div>
+  </div>
+</section>
+
+<section class="buy band dark" id="buy">
+  <div class="blob" style="width:420px;height:420px;background:#E9B872;opacity:.16;left:-120px;bottom:-100px"></div>
+  <div class="wrap">
+    <div class="stage rv">
+      <div class="book3" id="book2">
+        <div class="spine"></div><div class="pages"></div>
+        <img src="assets/img/cover.jpg" width="560" height="794" alt="כריכת הספר ביג מאמא" loading="lazy">
+      </div>
+      <div class="shadow"></div>
+    </div>
+    <div>
+      <p class="eyebrow rv">ביג מאמא · ד״ר גילי חכימה קוניאק</p>
+      <h2 class="rv" data-for="mom">הלידה שלך מתחילה הרבה לפני הציר הראשון</h2>
+      <h2 class="rv" data-for="doula" hidden>הנוכחות שלך היא חלק מהלידה</h2>
+      <ul class="rv">
+        <li>סיפור אישי, ידע מדעי וסיפורי לידה אמיתיים</li>
+        <li>לנשים לקראת לידה, ולדולות ולמיילדות</li>
+        <li>כריכה רכה</li>
+      </ul>
+      <div class="cta-row rv"><button type="button" class="btn btn-buy" data-info="buy">שמרי לי עותק <span class="arr" aria-hidden="true">←</span></button></div>
+      <p class="price rv">ההזמנות נפתחות בקרוב. השאירי פרטים, ותהיי מהראשונות לדעת כשהספר יוצא, כולל המחיר.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact band" id="contact">
+  <div class="wrap">
+    <div>
+    <p class="eyebrow rv">צור קשר</p>
+    <h2 class="rv">יש לך שאלה? כתבי לגילי</h2>
+    <p class="rv">על הספר, על הזמנה קבוצתית, על הרצאה או על ליווי. ההודעה מגיעה ישירות אליה.</p>
+    <div class="cta-row rv"><button type="button" class="btn btn-buy" data-info="contact">לכתוב לגילי במייל</button><a class="btn btn-line" href="#buy" data-info="group">הזמנה קבוצתית</a></div>
+    <p class="rv" style="margin:34px 0 12px">רוצה להמשיך את השיחה? שם אפשר להכיר את גילי מקרוב.</p>
+    <span class="igwrap rv"><a class="igx tilt lg" href="https://www.instagram.com/dr._gili_hakima_koniak/"><span class="ring" aria-hidden="true"><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" class="dot"/></svg></span><span class="txt"><b>עקבי אחרי גילי באינסטגרם</b><small>@dr._gili_hakima_koniak</small></span><span class="go" aria-hidden="true">←</span></a></span>
+    </div>
+    <!-- באתר האמיתי אפשר להטמיע את הרילס עצמו: iframe ל- instagram.com/reel/DJgIwm8ocr3/embed -->
+    <div class="phonewrap rv">
+      <a class="phone tilt" href="https://www.instagram.com/reel/DJgIwm8ocr3/" aria-label="לצפייה בסרטון של גילי באינסטגרם">
+        <span class="scr"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg></span><span class="cap"><b>צפי בסרטון של גילי</b><small>Instagram · Reel</small></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="sticky" id="sticky"><b>ביג מאמא</b><a class="btn btn-buy" href="#buy">שמרי לי עותק</a></div>
+
+<footer class="foot">
+  <b>ביג מאמא</b>
+  תמיכה וחיבור לכוחות החיים בלידה · ד״ר גילי חכימה קוניאק
+  <div><a class="btn btn-buy" href="#buy">שמרי לי עותק</a> <a class="btn btn-line" href="#contact" style="color:var(--cream);border-color:rgba(250,243,234,.5)">צור קשר</a></div>
+  <p style="margin:6px 0 0"><a href="https://www.instagram.com/dr._gili_hakima_koniak/" style="color:var(--cream)">גילי באינסטגרם</a></p>
+  <div class="credit"><a id="madeby" href="https://wa.me/972506022233?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%9F%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%91%D7%99%D7%92%20%D7%9E%D7%90%D7%9E%D7%90%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A4%D7%99%D7%AA%D7%95%D7%97%20%D7%90%D7%AA%D7%A8" lang="en" dir="ltr">Made by Ran Bar Maoz</a></div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <div class="dlg">
+    <p class="dk" id="dk"></p>
+    <h3 id="dt"></h3>
+    <p id="dd"></p>
+    <ul id="dl"></ul>
+    <div class="row"><button type="button" class="btn btn-buy" id="oclose">הבנתי</button></div>
+  </div>
+</dialog>
+
+<script src="js/main.js" defer></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="js/hero3d.js" defer></script>
+</body>
+</html>
