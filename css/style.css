@@ -67,7 +67,6 @@ html.js .rv.in{opacity:1;transform:none;transition:opacity .8s var(--ease),trans
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
 .seg button{min-height:48px;border:0;border-radius:999px;background:transparent;color:var(--cream);font:600 16px Assistant,sans-serif;cursor:pointer;transition:background .3s var(--ease),color .3s}
 .seg button[aria-pressed=true]{background:var(--cream);color:var(--ink);box-shadow:var(--e1)}
-/* ספר תלת-ממדי עם הכריכה */
 .stage{justify-self:center;perspective:1300px;width:min(100%,340px)}
 .book3{position:relative;aspect-ratio:560/794;transform-style:preserve-3d;transform:rotateY(-20deg) rotateX(4deg);transition:transform .6s var(--ease);animation:float 7s ease-in-out infinite}
 @keyframes float{50%{translate:0 -12px}}

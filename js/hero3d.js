@@ -1,5 +1,4 @@
-// רקע תלת-ממדי: קליפות ענבר ויין שנושמות. נעצר כשלא רואים אותו
-{
+(() => {
   const cv = document.getElementById('gl');
   const hero = cv.parentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -25,7 +24,6 @@
         group.add(mesh);
         return mesh;
       });
-      // גרגירי אור קטנים שמרחפים סביב
       const pg = new THREE.BufferGeometry(), N = 220, pos = new Float32Array(N * 3);
       for (let i = 0; i < N; i++) { const a = Math.random() * 6.28, b = Math.acos(2 * Math.random() - 1), rr = 2 + Math.random() * 1.6; pos.set([rr * Math.sin(b) * Math.cos(a), rr * Math.sin(b) * Math.sin(a), rr * Math.cos(b)], i * 3); }
       pg.setAttribute('position', new THREE.BufferAttribute(pos, 3));
@@ -56,6 +54,7 @@
         r.render(scene, cam);
         if (run && !reduce) requestAnimationFrame(draw);
       };
+      // עוצרים את הציור כשהאזור לא במסך, חוסך סוללה בטלפון
       const glObs = new IntersectionObserver(([e]) => { const was = run; run = e.isIntersecting && !document.hidden; if (run && !was) requestAnimationFrame(draw); });
       glObs.observe(hero);
       document.addEventListener('visibilitychange', () => { const was = run; run = !document.hidden; if (run && !was) requestAnimationFrame(draw); });
@@ -65,4 +64,4 @@
   } catch (err) { ok = false; }
   if (ok) document.querySelectorAll('.hero .fall').forEach(b => b.remove());
   else cv.remove();
-}
+})();
