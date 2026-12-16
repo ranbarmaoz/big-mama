@@ -35,7 +35,7 @@ img{max-width:100%;height:auto;display:block}
 .blob{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0;will-change:transform}
 html.js .rv{opacity:0;transform:translateY(30px)}
 html.js .rv.in{opacity:1;transform:none;transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.js .rv{opacity:1;transform:none}.big .w{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.js .rv{opacity:1;transform:none}#big .w{opacity:1;transform:none}}
 .nav{position:sticky;top:0;z-index:40;background:rgba(30,23,19,.95);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--cream)}
 .navrow{display:flex;align-items:center;gap:28px;padding:10px max(5vw,20px)}
 .logo{font:var(--dw) 26px/1 var(--disp);letter-spacing:var(--ls);text-decoration:none;color:var(--cream);white-space:nowrap}
