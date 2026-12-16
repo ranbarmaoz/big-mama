@@ -270,3 +270,9 @@ dialog::backdrop{background:rgba(30,23,19,.6);-webkit-backdrop-filter:blur(4px);
 .dlg ul{padding-inline-start:20px;color:var(--muted);margin:0}
 .dlg li{margin-bottom:6px}
 .dlg .row{display:flex;gap:10px;margin-top:22px}
+.totop{position:fixed;left:20px;bottom:24px;z-index:35;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--esp);color:var(--cream);box-shadow:0 12px 28px -8px rgba(30,23,19,.6),inset 0 0 0 1px rgba(233,184,114,.4);opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop svg{width:22px;height:22px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.totop:hover{background:var(--wine)}
+.totop:focus-visible{outline-color:var(--amber)}
+@media(max-width:860px){.totop{bottom:84px;left:16px;width:48px;height:48px}}

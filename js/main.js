@@ -143,7 +143,7 @@
   });
 
   // גלילה: פס התקדמות, ניווט, פרלקסה, מבוך, ספר מסתובב
-  const sticky = $('sticky'), prog = $('prog');
+  const sticky = $('sticky'), prog = $('prog'), toTop = $('totop');
   const heroCta = document.querySelector('.hero .cta-row');
   const buy = $('buy'), mazeSec = $('maze'), route = $('route');
   const pars = [...document.querySelectorAll('[data-par]')];
@@ -156,6 +156,7 @@
     ticking = false;
     const y = scrollY, vh = innerHeight, max = document.documentElement.scrollHeight - vh;
     prog.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+    toTop.classList.toggle('show', y > vh * .9);
     const bt = buy.getBoundingClientRect();
     sticky.classList.toggle('show', heroCta.getBoundingClientRect().bottom < 0 && !(bt.top < vh && bt.bottom > 0) );
     // הניווט מסמן את החלק שנמצא כרגע במסך
@@ -178,6 +179,8 @@
   };
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   addEventListener('resize', onScroll);
+
+  toTop.addEventListener('click', e => { e.preventDefault(); scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
 
   // הספר בראש העמוד מגיב לאצבע / לעכבר
   const book = $('book');
