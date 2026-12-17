@@ -1,32 +1,15 @@
-# ביג מאמא
+# big-mama
 
-אתר לספר "ביג מאמא - תמיכה וחיבור לכוחות החיים בלידה" מאת ד"ר גילי חכימה קוניאק.
+Landing page for the book "Big Mama" by Dr. Gili Hakima Koniak.
 
-## מבנה
+Plain HTML/CSS/JS, no build. The hero background is three.js.
 
-```
-index.html        העמוד
-css/style.css     עיצוב
-js/main.js        אינטראקציות, גלילה וחלונות
-js/hero3d.js      הרקע התלת-ממדי (three.js)
-assets/img/       תמונות
-robots.txt        חסום לאינדוקס עד ההשקה
-```
-
-## הרצה מקומית
+Run locally:
 
 ```
-python3 -m http.server 8000
+python3 -m http.server
 ```
 
-ואז לפתוח http://localhost:8000
+Before launch: open robots.txt, switch the robots meta to index, add canonical + og:image.
 
-## לפני השקה
-
-- robots.txt: לפתוח לאינדוקס
-- index.html: להחליף `noindex, nofollow` ב-`index, follow`, ולהוסיף canonical ו-og:image לדומיין
-- להחליף את חלון "כתבי לגילי" בכתובת מייל אמיתית
-
----
-
-© Ran Bar Maoz. כל הזכויות שמורות.
+© Ran Bar Maoz. All rights reserved.
